@@ -126,9 +126,3 @@
 | 005 | [Design Trade-offs](https://github.com/KamaliyaVishal/Interview_QA/blob/main/MOD9_005_Design_Trade_offs_Interview_Prep.md) | Consistency vs Availability · Latency vs Throughput · SQL vs NoSQL · Push vs Pull |
 
 ---
-<script src="https://res.wang.market/translate/translate.js"></script><!-- 切记下载这个放到自己服务器，下载方式：https://translate.zvo.cn/549734.html -->
-<script>
-translate.service.use('client.edge'); //设置机器翻译服务通道，相关说明参考 http://translate.zvo.cn/545867.html
-translate.listener.start(); //开启页面元素动态监控，js改变的内容也会被翻译，参考文档： http://translate.zvo.cn/4067.html
-translate.execute();//完成翻译初始化，进行翻译
-</script>
